@@ -1,4 +1,4 @@
-<<?php
+<?php
 
 // Sister's details
 $sisterName = "My Beautiful Sister";
